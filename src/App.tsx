@@ -14,7 +14,7 @@ function App() {
   return (
     <>
       <Slider min={32} max={256} step={1} value={numString} onChange={(e:any)=>setNumString(parseFloat(e?.target?.value))}></Slider>
-      <Typography>{numString}</Typography>
+      <Typography>釘の本数{numString}</Typography>
       <Slider aria-label="step" min={0.1} max={10} step={0.1} value={step.p/step.q} 
       onChange={(e:any)=>setStep(nearestRational(e.target.value,5))}></Slider>
       <Typography>{"step:{p:" + step.p + ", q:" + step.q + "} " + " 周期:" + lcm3(numString,step.p,step.q)}</Typography>
